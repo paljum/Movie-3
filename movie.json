@@ -1,0 +1,16 @@
+{
+  "movies": [
+    {
+      "id": "7cb4",
+      "title": "titanic",
+      "genre": "romance",
+      "year": 1981
+    },
+    {
+      "id": "9da7",
+      "title": "dumbo",
+      "genre": "family/musical",
+      "year": 1941
+    }
+  ]
+}

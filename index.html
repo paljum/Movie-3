@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🎬 Movie Collection Manager</h1>
+
+<!-- Add Movie Form -->
+<div class="card">
+    <h3>Add New Movie</h3>
+    <form id="add-movie-form">
+        <input type="text" id="title" placeholder="Title" required>
+        <input type="text" id="genre" placeholder="Genre">
+        <input type="number" id="year" placeholder="Release Year" required>
+        <button type="submit" class="add-btn">Add Movie</button>
+    </form>
+</div>
+
+<hr>
+
+<!-- Search + Sort -->
+<div class="controls">
+    <input type="text" id="search-input" placeholder="Search by title or genre">
+
+    <select id="sort-select">
+        <option value="default">Sort by</option>
+        <option value="title">Title (A → Z)</option>
+        <option value="year">Year (Newest → Oldest)</option>
+    </select>
+</div>
+
+<!-- Movie List -->
+<div id="movie-list"></div>
+
+<!-- Pagination -->
+<div id="pagination"></div>
+
+<!-- Edit Modal -->
+<div id="edit-modal" class="modal">
+    <div class="modal-content">
+        <h3>Edit Movie</h3>
+
+        <input type="text" id="edit-title">
+        <input type="text" id="edit-genre">
+        <input type="number" id="edit-year">
+
+        <button id="save-edit-btn" class="save-btn">Save Changes</button>
+        <button id="cancel-edit-btn" class="cancel-btn">Cancel</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
